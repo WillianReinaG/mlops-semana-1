@@ -110,3 +110,5 @@ if __name__ == '__main__':
     print("API REST disponible en: http://localhost:5000/api/predict")
     print("Endpoint de salud en: http://localhost:5000/health")
     app.run(debug=True, host='0.0.0.0', port=5000)
+
+

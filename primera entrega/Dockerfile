@@ -35,3 +35,5 @@ ENV PYTHONPATH=/app
 
 # Comando para ejecutar la aplicación
 CMD ["python", "app.py"]
+
+
